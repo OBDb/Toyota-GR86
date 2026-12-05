@@ -1,8 +1,8 @@
 command_id: 7A2.7AA.221324
 test_cases:
 - expected_values:
-    GR86_REMAINING_BAT_CAPACITY: 97.7
-  response: 7AA0562132403D1
+    GR86_REMAINING_BAT_CAPACITY: 88.9
+  response: 7AA056213240379
 - expected_values:
     GR86_REMAINING_BAT_CAPACITY: 100
   response: 7AA0562132403E8
