@@ -4,23 +4,8 @@ test_cases:
     GR86_ODO_7A2_10E5: 18776
   response: 7AA056210E524AC
 - expected_values:
-    GR86_ODO_7A2_10E5: 18782
-  response: 7AA056210E524AF
-- expected_values:
-    GR86_ODO_7A2_10E5: 18784
-  response: 7AA056210E524B0
-- expected_values:
-    GR86_ODO_7A2_10E5: 18792
-  response: 7AA056210E524B4
-- expected_values:
-    GR86_ODO_7A2_10E5: 18806
-  response: 7AA056210E524BB
-- expected_values:
-    GR86_ODO_7A2_10E5: 18818
-  response: 7AA056210E524C1
-- expected_values:
-    GR86_ODO_7A2_10E5: 18820
-  response: 7AA056210E524C2
-- expected_values:
     GR86_ODO_7A2_10E5: 18828
   response: 7AA056210E524C6
+- expected_values:
+    GR86_ODO_7A2_10E5: 19206
+  response: 7AA056210E52583
