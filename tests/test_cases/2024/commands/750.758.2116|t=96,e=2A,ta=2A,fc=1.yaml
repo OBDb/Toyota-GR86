@@ -1,45 +1,29 @@
 command_id: 750.758.2116|t=96,e=2A,ta=2A,fc=1
 test_cases:
 - expected_values:
-    GR86_TT_FL: 11
-    GR86_TT_FR: 12
-    GR86_TT_RL: 11
-    GR86_TT_RR: 12
+    GR86_TT_FL: 2
+    GR86_TT_FR: 2
+    GR86_TT_RL: 2
+    GR86_TT_RR: 2
   response: |-
-    7582A10076116333433
-    7582A21340000000000
+    7582A100761162A2A2A
+    7582A212A0000000000
 - expected_values:
-    GR86_TT_FL: 17
-    GR86_TT_FR: 17
-    GR86_TT_RL: 15
-    GR86_TT_RR: 15
+    GR86_TT_FL: 9
+    GR86_TT_FR: 9
+    GR86_TT_RL: 7
+    GR86_TT_RR: 7
   response: |-
-    7582A10076116373939
-    7582A21370000000000
+    7582A100761162F3131
+    7582A212F0000000000
 - expected_values:
-    GR86_TT_FL: 19
-    GR86_TT_FR: 18
-    GR86_TT_RL: 16
-    GR86_TT_RR: 16
+    GR86_TT_FL: 10
+    GR86_TT_FR: 11
+    GR86_TT_RL: 8
+    GR86_TT_RR: 8
   response: |-
-    7582A10076116383A3B
-    7582A21380000000000
-- expected_values:
-    GR86_TT_FL: 23
-    GR86_TT_FR: 21
-    GR86_TT_RL: 19
-    GR86_TT_RR: 18
-  response: |-
-    7582A100761163B3D3F
-    7582A213A0000000000
-- expected_values:
-    GR86_TT_FL: 23
-    GR86_TT_FR: 23
-    GR86_TT_RL: 21
-    GR86_TT_RR: 20
-  response: |-
-    7582A100761163D3F3F
-    7582A213C0000000000
+    7582A10076116303332
+    7582A21300000000000
 - expected_values:
     GR86_TT_FL: 26
     GR86_TT_FR: 26

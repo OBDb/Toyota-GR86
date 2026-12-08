@@ -7,5 +7,5 @@ test_cases:
     GR86_ODO_7A2_10E5: 19206
   response: 7AA056210E52583
 - expected_values:
-    GR86_ODO_7A2_10E5: 19376
-  response: 7AA056210E525D8
+    GR86_ODO_7A2_10E5: 19420
+  response: 7AA056210E525EE
