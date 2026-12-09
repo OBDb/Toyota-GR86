@@ -1,8 +1,8 @@
 command_id: 7E0.015C
 test_cases:
 - expected_values:
-    EOT: 19
-  response: 7E803415C3B
+    EOT: 16
+  response: 7E803415C38
 - expected_values:
     EOT: 94
   response: 7E803415C86
