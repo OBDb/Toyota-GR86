@@ -10,6 +10,9 @@ test_cases:
     GR86_MAF_AVG: 3.67
   response: 7AA056212ED016F
 - expected_values:
+    GR86_MAF_AVG: 4.21
+  response: 7AA056212ED01A5
+- expected_values:
     GR86_MAF_AVG: 5.24
   response: 7AA056212ED020C
 - expected_values:
