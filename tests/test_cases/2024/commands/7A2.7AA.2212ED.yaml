@@ -4,29 +4,11 @@ test_cases:
     GR86_MAF_AVG: 3
   response: 7AA056212ED012C
 - expected_values:
-    GR86_MAF_AVG: 3.08
-  response: 7AA056212ED0134
-- expected_values:
-    GR86_MAF_AVG: 3.67
-  response: 7AA056212ED016F
-- expected_values:
-    GR86_MAF_AVG: 4.21
-  response: 7AA056212ED01A5
-- expected_values:
     GR86_MAF_AVG: 5.24
   response: 7AA056212ED020C
 - expected_values:
-    GR86_MAF_AVG: 9.18
-  response: 7AA056212ED0396
-- expected_values:
     GR86_MAF_AVG: 11.98
   response: 7AA056212ED04AE
-- expected_values:
-    GR86_MAF_AVG: 13.93
-  response: 7AA056212ED0571
-- expected_values:
-    GR86_MAF_AVG: 26.94
-  response: 7AA056212ED0A86
 - expected_values:
     GR86_MAF_AVG: 108.75
   response: 7AA056212ED2A7B

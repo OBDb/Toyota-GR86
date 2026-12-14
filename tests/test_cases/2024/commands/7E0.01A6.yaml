@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ODO: 19485
   response: 7E80641A60002F922
+- expected_values:
+    ODO: 19727.2
+  response: 7E80641A600030298
