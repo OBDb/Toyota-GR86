@@ -29,10 +29,10 @@ test_cases:
 - expected_values:
     GR86_TT_FL: 30
     GR86_TT_FR: 29
-    GR86_TT_RL: 25
+    GR86_TT_RL: 24
     GR86_TT_RR: 23
   response: |-
-    7582A10076116414546
+    7582A10076116404546
     7582A213F0000000000
 - expected_values:
     GR86_TT_FL: 30
@@ -46,7 +46,15 @@ test_cases:
     GR86_TT_FL: 31
     GR86_TT_FR: 29
     GR86_TT_RL: 25
-    GR86_TT_RR: 24
+    GR86_TT_RR: 23
   response: |-
     7582A10076116414547
+    7582A213F0000000000
+- expected_values:
+    GR86_TT_FL: 31
+    GR86_TT_FR: 29
+    GR86_TT_RL: 26
+    GR86_TT_RR: 24
+  response: |-
+    7582A10076116424547
     7582A21400000000000
