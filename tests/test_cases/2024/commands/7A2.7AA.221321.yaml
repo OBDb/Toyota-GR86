@@ -1,8 +1,8 @@
 command_id: 7A2.7AA.221321
 test_cases:
 - expected_values:
-    GR86_BAT_TERMINAL_VOLTAGE: 12.159
-  response: 7AA056213212F7F
+    GR86_BAT_TERMINAL_VOLTAGE: 12.152
+  response: 7AA056213212F78
 - expected_values:
     GR86_BAT_TERMINAL_VOLTAGE: 13.568
   response: 7AA056213213500
