@@ -10,6 +10,12 @@ test_cases:
     7582A10076116000000
     7582A21000000000000
 - expected_values:
+    GR86_TT_FL: 9
+    GR86_TT_RR: 10
+  response: |-
+    7582A10076116000031
+    7582A21320000000000
+- expected_values:
     GR86_TT_FL: 11
   response: |-
     7582A10076116000033
